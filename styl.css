@@ -1,0 +1,26 @@
+body{
+    background-color: rgba(0, 255, 255, 0.836);
+}
+.fa-circle{
+    font-size: 700%;
+    color: rgba(234, 231, 65, 0.849);
+}
+.fa-cloud{
+    font-size: 350%;
+    color: white;
+    margin-top: 10px;
+    margin-left: 20%;
+    animation: flotter 10s ease-out forwards;
+}
+@keyframes flotter {
+   0% {
+    transform: scale(2) translate(1, 1);
+    filter: blur(1px);
+  }
+  50% {
+    transform: scale(1.5) translate(20px, -20px); /* S'agrandit et se déplace */
+  }
+  100%{
+    translate(20px, -20px);
+  }
+}
